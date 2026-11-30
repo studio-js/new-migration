@@ -41,3 +41,7 @@ git clone https://github.com/studio-js/new-migration.git .claude/skills/new-migr
 
 - [dev-db-apply](https://github.com/studio-js/dev-db-apply): 병합된 마이그레이션을 개발 DB에 적용
 - [pr-check](https://github.com/studio-js/pr-check): 초안 PR 전 검사와 PR 본문 작성
+
+## 라이선스
+
+MIT License입니다. 전문은 `LICENSE` 에 있습니다.
